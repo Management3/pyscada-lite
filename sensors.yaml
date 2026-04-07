@@ -1,0 +1,23 @@
+# PySCADA-Lite sensor configuration
+# Edit this file to add, remove, or retune sensors without touching code.
+
+sensors:
+  - id: reactor-temp-01
+    type: temperature
+    baseline: 78.0
+    interval_seconds: 1.0
+    min_threshold: 60.0
+    max_threshold: 85.0
+
+  - id: line-pressure-02
+    type: pressure
+    baseline: 4.2
+    interval_seconds: 1.0
+    min_threshold: 3.0
+    max_threshold: 5.0
+
+  - id: pump-vibration-03
+    type: vibration
+    baseline: 2.5
+    interval_seconds: 1.0
+    max_threshold: 4.5
